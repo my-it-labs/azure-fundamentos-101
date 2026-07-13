@@ -1,0 +1,13 @@
+---
+description: Contexto del curso Azure Fundamentos 101
+globs:
+  - "**/*"
+---
+
+# Curso Introducción a Microsoft Azure
+
+- Workspace: `azure-fundamentos-101` — no el template.
+- Entrega: fork + Codespaces (CLI/guías) + **suscripción Azure** del alumno.
+- Labs: Portal + `az` CLI; prefijo `lab-az101-*`; cleanup obligatorio.
+- Diseño en `.agent/diseno/` — sin horas en material alumno.
+- Temario 12 h → M01–M09 (lab final integrado).

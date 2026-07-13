@@ -1,0 +1,20 @@
+# Variables del laboratorio Azure — copia a lab-vars.sh
+# cp scripts/lab-vars.example scripts/lab-vars.sh
+
+# Sufijo único por alumno (iniciales, alias, no datos personales sensibles)
+LAB_SUFFIX="alumno01"
+
+# Prefijo de todos los recursos
+LAB_PREFIX="lab-az101-${LAB_SUFFIX}"
+
+# Región (mantén una sola durante el curso)
+AZURE_LOCATION="westeurope"
+
+# Resource group principal del curso
+LAB_RG="${LAB_PREFIX}-rg"
+
+# Storage account: solo [a-z0-9], 3-24 chars (globalmente único)
+LAB_SA_NAME="labaz101${LAB_SUFFIX}"
+
+# Suscripción (opcional; si vacío usa la default de az account)
+# AZURE_SUBSCRIPTION_ID=""

@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "azure-fundamentos-101",
+      "path": "/home/david/Cursos/azure-fundamentos-101"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": true
+    }
+  }
+}
